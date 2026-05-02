@@ -1,0 +1,2139 @@
+[
+  {
+    "name": "Air Blast",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Subtle", "Ranged"],
+    "descriptor": "Air",
+    "description": "You strike with a powerful blast of compressed air that hits with hammering force."
+  },
+  {
+    "name": "Air Burst",
+    "base_effect": "Affliction",
+    "cost_per_rank": 3,
+    "modifiers": ["Ranged", "Overcome by Fortitude", "Dazed, Stunned, Incapacitated"],
+    "descriptor": "Air",
+    "description": "An explosive outward blast of compressed air causing a thunderclap."
+  },
+  {
+    "name": "Air Rifle",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged", "Variable Descriptor"],
+    "descriptor": "Air",
+    "description": "Use compressed air to propel small objects as projectiles."
+  },
+  {
+    "name": "Blinding Gust",
+    "base_effect": "Affliction",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged", "Resisted by Dodge", "Limited to Vision"],
+    "descriptor": "Air",
+    "description": "A wind kicks up dust and debris to fly into a target's eyes."
+  },
+  {
+    "name": "Flinging Gust",
+    "base_effect": "Move Object",
+    "cost_per_rank": 1,
+    "modifiers": ["Limited Direction"],
+    "descriptor": "Air",
+    "description": "A powerful gust of wind picks up your target and flings it a considerable distance."
+  },
+  {
+    "name": "Stench",
+    "base_effect": "Affliction",
+    "cost_per_rank": 2,
+    "modifiers": ["Resisted by Dodge", "Smell-Dependent"],
+    "descriptor": "Air",
+    "description": "Fill the air around the target with a disgusting, nauseating stench."
+  },
+  {
+    "name": "Suffocation",
+    "base_effect": "Affliction",
+    "cost_per_rank": 4,
+    "modifiers": ["Resisted by Dodge", "Fatigued, Exhausted, Incapacitated"],
+    "descriptor": "Air",
+    "description": "You cut off a target's air, causing them to suffocate."
+  },
+  {
+    "name": "Tornado",
+    "base_effect": "Damage",
+    "cost_per_rank": 4,
+    "modifiers": ["Ranged", "Variable Descriptor", "Limited to Visual"],
+    "descriptor": "Air",
+    "description": "You create a powerful whirlwind capable of damaging structures and lifting objects."
+  },
+  {
+    "name": "Air Bubble",
+    "base_effect": "Protection",
+    "cost_per_rank": 6,
+    "modifiers": ["Sustained", "Affects Others", "Immunity 2 (Suffocation)", "Cloud Area"],
+    "descriptor": "Air",
+    "description": "Create a 30-foot bubble of fresh, breathable air."
+  },
+  {
+    "name": "Deflecting Winds",
+    "base_effect": "Deflect",
+    "cost_per_rank": 1,
+    "modifiers": ["Burst Area", "Limited to Physical Projectiles"],
+    "descriptor": "Air",
+    "description": "Wield the winds to deflect ranged attacks, setting up a swirling barrier."
+  },
+  {
+    "name": "Crushing Grip",
+    "base_effect": "Enhanced Strength",
+    "cost_per_rank": 1,
+    "modifiers": ["Limited to Grabs", "Improved Grab", "Improved Hold"],
+    "descriptor": "Animal",
+    "description": "A mighty grip able to hold and squeeze an opponent."
+  },
+  {
+    "name": "Ferocious Charge",
+    "base_effect": "Damage",
+    "cost_per_rank": 1,
+    "modifiers": ["Strength-based", "Limited to While Charging"],
+    "descriptor": "Animal",
+    "description": "With a rush of movement at your opponent, you hit with considerable force."
+  },
+  {
+    "name": "Natural Weapons",
+    "base_effect": "Damage",
+    "cost_per_rank": 1,
+    "modifiers": ["Strength-based", "Penetrating"],
+    "descriptor": "Animal",
+    "description": "Weapons ranging from sharp claws and teeth to fangs or horns."
+  },
+  {
+    "name": "Quills",
+    "base_effect": "Damage",
+    "cost_per_rank": 4,
+    "modifiers": ["Reaction (to being touched)"],
+    "descriptor": "Animal",
+    "description": "A coat of sharp quills or spines, making it dangerous to grab you."
+  },
+  {
+    "name": "Shock",
+    "base_effect": "Affliction",
+    "cost_per_rank": 2,
+    "modifiers": ["Cumulative", "Reaction"],
+    "descriptor": "Animal",
+    "description": "Deliver a powerful electric shock by touch."
+  },
+  {
+    "name": "Terrifying Roar",
+    "base_effect": "Enhanced Intimidation",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Animal",
+    "description": "Emit a fearsome roar able to shake and startle your foes."
+  },
+  {
+    "name": "Venom",
+    "base_effect": "Affliction",
+    "cost_per_rank": 3,
+    "modifiers": ["Progressive", "Resisted by Toughness"],
+    "descriptor": "Animal",
+    "description": "Inject venom into a target via fangs or stingers."
+  },
+  {
+    "name": "Webbing",
+    "base_effect": "Affliction",
+    "cost_per_rank": 3,
+    "modifiers": ["Ranged", "Cumulative", "Extra Condition", "Limited Degree"],
+    "descriptor": "Animal",
+    "description": "Produce strong webbing to hinder and immobilize targets."
+  },
+  {
+    "name": "Protective Hide",
+    "base_effect": "Protection",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Animal",
+    "description": "Your skin is tougher than normal (leathery or scaled)."
+  },
+  {
+    "name": "Regrowth",
+    "base_effect": "Regeneration",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Animal",
+    "description": "Regrow lost body parts and heal quickly from injury."
+  },
+  {
+    "name": "Squeeze Through",
+    "base_effect": "Movement",
+    "cost_per_rank": 1,
+    "modifiers": ["Permeate", "Limited to Small Spaces"],
+    "descriptor": "Animal",
+    "description": "Compress your body to squeeze through small spaces."
+  },
+  {
+    "name": "Serpent Slither",
+    "base_effect": "Movement",
+    "cost_per_rank": 2,
+    "modifiers": ["Slithering"],
+    "descriptor": "Animal",
+    "description": "Slide along the ground and climb head-first down surfaces."
+  },
+  {
+    "name": "Wall-Walker",
+    "base_effect": "Movement",
+    "cost_per_rank": 2,
+    "modifiers": ["Wall-Crawling"],
+    "descriptor": "Animal",
+    "description": "Stick to walls and ceilings like an insect."
+  },
+  {
+    "name": "Wings",
+    "base_effect": "Flight",
+    "cost_per_rank": 1,
+    "modifiers": ["Wings"],
+    "descriptor": "Animal",
+    "description": "Functional wings allowing you to fly."
+  },
+  {
+    "name": "Animal Companion",
+    "base_effect": "Summon",
+    "cost_per_rank": 3,
+    "modifiers": ["Heroic", "Self-Powered"],
+    "descriptor": "Animal",
+    "description": "An animal ally able to carry out your commands."
+  },
+  {
+    "name": "Animal Form",
+    "base_effect": "Morph",
+    "cost_per_rank": 6,
+    "modifiers": ["Metamorph"],
+    "descriptor": "Animal",
+    "description": "Transform into an animal or animal-like form."
+  },
+  {
+    "name": "Animal Mimicry",
+    "base_effect": "Variable",
+    "cost_per_rank": 6,
+    "modifiers": ["Limited to traits possessed by animals"],
+    "descriptor": "Animal",
+    "description": "Temporarily mimic the physical traits of different animals."
+  },
+  {
+    "name": "Chameleon Camouflage",
+    "base_effect": "Concealment",
+    "cost_per_rank": 2,
+    "modifiers": ["Visual", "Blending"],
+    "descriptor": "Animal",
+    "description": "Shift your color and pattern to match your surroundings."
+  },
+  {
+    "name": "Create Chimera",
+    "base_effect": "Summon",
+    "cost_per_rank": 4,
+    "modifiers": ["Broad Type (Mixed Animals)", "Heroic"],
+    "descriptor": "Animal",
+    "description": "Merge two or more different animals to create a chimera."
+  },
+  {
+    "name": "Multiple Limbs",
+    "base_effect": "Extra Limbs",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Animal",
+    "description": "Additional limbs, like a prehensile tail or extra arms."
+  },
+  {
+    "name": "Speak With Animals",
+    "base_effect": "Comprehend",
+    "cost_per_rank": 4,
+    "modifiers": ["Animals"],
+    "descriptor": "Animal",
+    "description": "Communicate with animals so they can respond to you."
+  },
+  {
+    "name": "Animal Summoning",
+    "base_effect": "Summon",
+    "cost_per_rank": 6,
+    "modifiers": ["Broad Type", "Horde", "Multiple Minions"],
+    "descriptor": "Animal",
+    "description": "Summon swarms or packs of animals to do your bidding."
+  },
+  {
+    "name": "Cold Blast",
+    "base_effect": "Affliction",
+    "cost_per_rank": 2,
+    "modifiers": ["Resisted by Fortitude", "Fatigued, Exhausted, Incapacitated"],
+    "descriptor": "Cold",
+    "description": "Strike targets with a blast of freezing air."
+  },
+  {
+    "name": "Cryokinesis",
+    "base_effect": "Affliction",
+    "cost_per_rank": 5,
+    "modifiers": ["Dazed, Stunned, Transformed (Frozen)"],
+    "descriptor": "Cold",
+    "description": "Lower a target's temperature to freeze it solid."
+  },
+  {
+    "name": "Flash Freeze",
+    "base_effect": "Weaken",
+    "cost_per_rank": 2,
+    "modifiers": ["Toughness", "Affects Only Objects"],
+    "descriptor": "Cold",
+    "description": "Flash freeze an object, causing it to become brittle."
+  },
+  {
+    "name": "Freezing Aura",
+    "base_effect": "Damage",
+    "cost_per_rank": 4,
+    "modifiers": ["Reaction (touch)"],
+    "descriptor": "Cold",
+    "description": "Your body is so cold it burns those who touch it."
+  },
+  {
+    "name": "Hailstorm",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Indirect 2", "Area"],
+    "descriptor": "Cold",
+    "description": "Pelt targets with large hailstones."
+  },
+  {
+    "name": "Ice Blast",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged"],
+    "descriptor": "Cold",
+    "description": "A solid ram, spear, or shower of ice strikes the target."
+  },
+  {
+    "name": "Ice Binding",
+    "base_effect": "Affliction",
+    "cost_per_rank": 3,
+    "modifiers": ["Extra Condition", "Limited Degree"],
+    "descriptor": "Cold",
+    "description": "Thick ice forms around your target, trapping them."
+  },
+  {
+    "name": "Ice Slick",
+    "base_effect": "Affliction",
+    "cost_per_rank": 3,
+    "modifiers": ["Alternate Resistance", "Extra Condition"],
+    "descriptor": "Cold",
+    "description": "Coat a surface with slick ice, making it difficult to stand."
+  },
+  {
+    "name": "Snowblind",
+    "base_effect": "Affliction",
+    "cost_per_rank": 2,
+    "modifiers": ["Limited to Vision"],
+    "descriptor": "Cold",
+    "description": "Strike a target temporarily blind using snow reflections."
+  },
+  {
+    "name": "Ice Sculpting",
+    "base_effect": "Create",
+    "cost_per_rank": 2,
+    "modifiers": ["Permanent"],
+    "descriptor": "Cold",
+    "description": "Create and shape masses of ice into barriers or bridges."
+  },
+  {
+    "name": "Snow Form",
+    "base_effect": "Immunity",
+    "cost_per_rank": 5,
+    "modifiers": ["Cold Effects", "Insubstantial 1"],
+    "descriptor": "Cold",
+    "description": "Transform into a being of living snow."
+  },
+  {
+    "name": "Thermal Vision",
+    "base_effect": "Senses",
+    "cost_per_rank": 1,
+    "modifiers": ["Infravision"],
+    "descriptor": "Cold",
+    "description": "See gradations of temperature."
+  },
+  {
+    "name": "Ice Slides",
+    "base_effect": "Flight",
+    "cost_per_rank": 1,
+    "modifiers": ["Platform"],
+    "descriptor": "Cold",
+    "description": "Create bridges and slides of ice to surf along."
+  },
+  {
+    "name": "Cosmic Blast",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged", "Variable Descriptor"],
+    "descriptor": "Cosmic",
+    "description": "Unleash a blast of pure cosmic energy."
+  },
+  {
+    "name": "Meteor Shower",
+    "base_effect": "Damage",
+    "cost_per_rank": 3,
+    "modifiers": ["Ranged", "Multiattack", "Indirect"],
+    "descriptor": "Cosmic",
+    "description": "A bombardment of fiery streaks strikes the target."
+  },
+  {
+    "name": "Nebular Field",
+    "base_effect": "Concealment",
+    "cost_per_rank": 4,
+    "modifiers": ["Cloud Area", "Visual"],
+    "descriptor": "Cosmic",
+    "description": "Conjure a swirling cloud of nebular gases."
+  },
+  {
+    "name": "Spaceworthy",
+    "base_effect": "Immunity",
+    "cost_per_rank": 5,
+    "modifiers": ["Cold, Suffocation, Radiation, Vacuum"],
+    "descriptor": "Cosmic",
+    "description": "Survive unaided in the void of space."
+  },
+  {
+    "name": "Cosmic Mastery",
+    "base_effect": "Variable",
+    "cost_per_rank": 7,
+    "modifiers": ["Cosmic Powers"],
+    "descriptor": "Cosmic",
+    "description": "Wield great, but vaguely defined, cosmic power."
+  },
+  {
+    "name": "Night Terrors",
+    "base_effect": "Affliction",
+    "cost_per_rank": 2,
+    "modifiers": ["Resisted by Will", "Entranced, Compelled, Controlled"],
+    "descriptor": "Darkness",
+    "description": "Project primal fear onto targets."
+  },
+  {
+    "name": "Shadow Walk",
+    "base_effect": "Teleport",
+    "cost_per_rank": 1,
+    "modifiers": ["Medium (shadows)"],
+    "descriptor": "Darkness",
+    "description": "Step into a shadow and emerge from another."
+  },
+  {
+    "name": "Shadow Form",
+    "base_effect": "Concealment",
+    "cost_per_rank": 5,
+    "modifiers": ["Insubstantial 3", "Slithering"],
+    "descriptor": "Darkness",
+    "description": "Transform into a living shadow."
+  },
+  {
+    "name": "Dream Trap",
+    "base_effect": "Affliction",
+    "cost_per_rank": 1,
+    "modifiers": ["Limited to Sleeping Targets"],
+    "descriptor": "Darkness",
+    "description": "Trap a sleeping target in a coma."
+  },
+  {
+    "name": "Earth Blast",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged"],
+    "descriptor": "Earth",
+    "description": "Hurl a mass of earth at your target."
+  },
+  {
+    "name": "Earthworks",
+    "base_effect": "Create",
+    "cost_per_rank": 2,
+    "modifiers": [],
+    "descriptor": "Earth",
+    "description": "Form objects molded from earth and rock."
+  },
+  {
+    "name": "Electrical Absorption",
+    "base_effect": "Healing",
+    "cost_per_rank": 4,
+    "modifiers": ["Reaction", "Energizing", "Limited to Self"],
+    "descriptor": "Electricity",
+    "description": "Absorb electricity to recover from damage or fatigue."
+  },
+  {
+    "name": "Lightning Bolt",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged"],
+    "descriptor": "Electricity",
+    "description": "Hurl a bolt of lightning at your target."
+  },
+  {
+    "name": "Electrical Form",
+    "base_effect": "Insubstantial",
+    "cost_per_rank": 5,
+    "modifiers": ["Rank 3 (Energy)"],
+    "descriptor": "Electricity",
+    "description": "Transform into a being of living electricity. Immune to physical harm but affected by energy."
+  },
+  {
+    "name": "Electro-Flight",
+    "base_effect": "Flight",
+    "cost_per_rank": 2,
+    "modifiers": [],
+    "descriptor": "Electricity",
+    "description": "Ride electromagnetic fields to fly through the air."
+  },
+  {
+    "name": "Electro-Shaping",
+    "base_effect": "Damage",
+    "cost_per_rank": 5,
+    "modifiers": ["Ranged", "Shapeable Area", "Concentration", "Selective"],
+    "descriptor": "Electricity",
+    "description": "Shape electricity into walls, rings, or 'lightning cages'. Lasts as long as you concentrate."
+  },
+  {
+    "name": "Blackout",
+    "base_effect": "Nullify",
+    "cost_per_rank": 4,
+    "modifiers": ["Broad (Electronics)", "Burst Area", "Simultaneous", "Close Range"],
+    "descriptor": "Electricity",
+    "description": "Drain and shut down all electric power in an area around you without permanently damaging it."
+  },
+  {
+    "name": "Fireball",
+    "base_effect": "Damage",
+    "cost_per_rank": 3,
+    "modifiers": ["Ranged", "Burst Area"],
+    "descriptor": "Fire",
+    "description": "Hurl a sphere of fire that explodes on contact, engulfing multiple targets."
+  },
+  {
+    "name": "Fiery Breath",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Cone Area"],
+    "descriptor": "Fire",
+    "description": "Breathe or project a cone-shaped gout of fire."
+  },
+  {
+    "name": "Flame Aura",
+    "base_effect": "Damage",
+    "cost_per_rank": 4,
+    "modifiers": ["Reaction (to being touched)"],
+    "descriptor": "Fire",
+    "description": "Surround your body in an aura of flames, damaging anything touching you."
+  },
+  {
+    "name": "Immolate",
+    "base_effect": "Damage",
+    "cost_per_rank": 4,
+    "modifiers": ["Ranged", "Concentration"],
+    "descriptor": "Fire",
+    "description": "Wreathe a target in flames, which continue burning as long as you concentrate on maintaining them."
+  },
+  {
+    "name": "Melt",
+    "base_effect": "Weaken",
+    "cost_per_rank": 2,
+    "modifiers": ["Toughness", "Affects Objects Only"],
+    "descriptor": "Fire",
+    "description": "Generate heat intense enough to soften and melt materials from ice to plastic, stone, or even metal."
+  },
+  {
+    "name": "Nova Burst",
+    "base_effect": "Damage",
+    "cost_per_rank": 1,
+    "modifiers": ["Burst Area", "Tiring"],
+    "descriptor": "Fire",
+    "description": "Emit a massive fiery explosion in all directions around you, tiring you from the effort."
+  },
+  {
+    "name": "Fire Form",
+    "base_effect": "Insubstantial",
+    "cost_per_rank": 5,
+    "modifiers": ["Rank 3 (Energy)"],
+    "descriptor": "Fire",
+    "description": "Transform into a being of living flame. Immune to physical harm but harmless to touch without an Aura."
+  },
+  {
+    "name": "Laser Beam",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged"],
+    "descriptor": "Light",
+    "description": "Project a coherent beam of light able to deliver a blast of focused energy."
+  },
+  {
+    "name": "Pulse Laser",
+    "base_effect": "Damage",
+    "cost_per_rank": 3,
+    "modifiers": ["Ranged", "Multiattack"],
+    "descriptor": "Light",
+    "description": "Fire rapid bursts of lasers to strike multiple targets or focus on a single target for massive damage."
+  },
+  {
+    "name": "Photonic Shield",
+    "base_effect": "Protection",
+    "cost_per_rank": 1,
+    "modifiers": ["Sustained"],
+    "descriptor": "Light",
+    "description": "Surround yourself with a glowing aura of 'hard light' able to resist attacks."
+  },
+  {
+    "name": "Holograms",
+    "base_effect": "Illusion",
+    "cost_per_rank": 2,
+    "modifiers": ["Visual Only"],
+    "descriptor": "Light",
+    "description": "Create realistic, three-dimensional visual illusions out of projected light."
+  },
+  {
+    "name": "Light Constructs",
+    "base_effect": "Create",
+    "cost_per_rank": 2,
+    "modifiers": [],
+    "descriptor": "Light",
+    "description": "Create 'hard light' constructs that function like physical objects."
+  },
+  {
+    "name": "Warp Light",
+    "base_effect": "Concealment",
+    "cost_per_rank": 4,
+    "modifiers": ["Visual Senses"],
+    "descriptor": "Light",
+    "description": "Bend and warp light to become invisible to the naked eye and cameras."
+  },
+  {
+    "name": "Radiation Blast",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged"],
+    "descriptor": "Radiation",
+    "description": "Project a damaging beam of radiation. Often penetrates shielding."
+  },
+  {
+    "name": "Radiation Sickness",
+    "base_effect": "Affliction",
+    "cost_per_rank": 4,
+    "modifiers": ["Ranged", "Progressive", "Resisted by Fortitude", "Impaired, Disabled, Incapacitated"],
+    "descriptor": "Radiation",
+    "description": "Bombardment of radiation induces cellular damage and severe illness."
+  },
+  {
+    "name": "Nuclear Shift",
+    "base_effect": "Teleport",
+    "cost_per_rank": 1,
+    "modifiers": ["Medium (Radiation Sources)"],
+    "descriptor": "Radiation",
+    "description": "Merge with a radiation source, traveling via quantum interaction to reappear from another source."
+  },
+  {
+    "name": "Irradiate",
+    "base_effect": "Environment",
+    "cost_per_rank": 1,
+    "modifiers": ["Subtle", "Heat Equivalency"],
+    "descriptor": "Radiation",
+    "description": "Raise ambient radiation to toxic levels. Invisible to normal senses."
+  },
+  {
+    "name": "Scrub Radiation",
+    "base_effect": "Nullify",
+    "cost_per_rank": 3,
+    "modifiers": ["Broad (Radiation)", "Burst Area", "Simultaneous", "Close Range"],
+    "descriptor": "Radiation",
+    "description": "Neutralize radiation in an area, rendering it clean and safe for living things."
+  },
+  {
+    "name": "Buzzsaw",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Penetrating"],
+    "descriptor": "Sonic",
+    "description": "Vibrate your hands at a high frequency, turning them into powerful cutting implements."
+  },
+  {
+    "name": "Deafening Shriek",
+    "base_effect": "Affliction",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged", "Cumulative", "Resisted by Fortitude", "Limited to Hearing"],
+    "descriptor": "Sonic",
+    "description": "Blast targets with sound intense enough to temporarily deafen them."
+  },
+  {
+    "name": "Shatter",
+    "base_effect": "Weaken",
+    "cost_per_rank": 2,
+    "modifiers": ["Toughness", "Affects Objects Only"],
+    "descriptor": "Sonic",
+    "description": "An intense beam of ultrasound that can shatter crystalline objects or liquefy solid matter."
+  },
+  {
+    "name": "Sonic Flight",
+    "base_effect": "Flight",
+    "cost_per_rank": 1,
+    "modifiers": ["Noticeable"],
+    "descriptor": "Sonic",
+    "description": "Borne aloft on sound waves. Produces a lot of noise, making stealth impossible."
+  },
+  {
+    "name": "Phase Cancellation",
+    "base_effect": "Nullify",
+    "cost_per_rank": 4,
+    "modifiers": ["Broad (Sonic)", "Burst Area", "Simultaneous", "Concentration"],
+    "descriptor": "Sonic",
+    "description": "Emit a counter-wave that nullifies all sonic effects and powers in the targeted area."
+  },
+  {
+    "name": "Animation",
+    "base_effect": "Summon",
+    "cost_per_rank": 3,
+    "modifiers": ["Perception Range", "Limited to Available Objects"],
+    "descriptor": "Summon",
+    "description": "Imbue inanimate objects in your line of sight with animation and a semblance of life, turning them into constructs under your control."
+  },
+  {
+    "name": "Energy Constructs",
+    "base_effect": "Summon",
+    "cost_per_rank": 5,
+    "modifiers": ["Ranged", "Broad Type (Energy)", "Controlled"],
+    "descriptor": "Summon",
+    "description": "Create mobile, semi-intelligent constructs out of a particular medium (light, sound, shadows, etc.) to act as you direct."
+  },
+  {
+    "name": "Duplication",
+    "base_effect": "Summon",
+    "cost_per_rank": 4,
+    "modifiers": ["Heroic", "Active"],
+    "descriptor": "Summon",
+    "description": "Create an exact duplicate of yourself. Your duplicate is an agent with the same capabilities as you, minus the ability to duplicate further."
+  },
+  {
+    "name": "Swarm",
+    "base_effect": "Summon",
+    "cost_per_rank": 4,
+    "modifiers": ["Active", "Controlled", "Insubstantial (Swarm trait)"],
+    "descriptor": "Summon",
+    "description": "Summon a massive swarm of identical agents (insects, vermin, nanobots) that act as a single entity rather than individual minions."
+  },
+  {
+    "name": "Summon Steed",
+    "base_effect": "Summon",
+    "cost_per_rank": 3,
+    "modifiers": ["Continuous"],
+    "descriptor": "Summon",
+    "description": "Summon a loyal steed with traits equal to a horse, potentially granting it additional movement powers like Flight."
+  },
+  {
+    "name": "Summon Vehicle",
+    "base_effect": "Summon",
+    "cost_per_rank": 3,
+    "modifiers": ["Controlled"],
+    "descriptor": "Summon",
+    "description": "Conjure up a vehicle to transport you. Cost is based on the vehicle's equipment point total."
+  },
+  {
+    "name": "Empower Bystander",
+    "base_effect": "Summon",
+    "cost_per_rank": 2,
+    "modifiers": ["General Type", "Limited to Available Subjects"],
+    "descriptor": "Summon",
+    "description": "Grant an otherwise ordinary being (human or animal) powers to become your temporary agent. When the effect ends, they revert to normal."
+  },
+  {
+    "name": "Combine (Gestalt)",
+    "base_effect": "Summon",
+    "cost_per_rank": 2,
+    "modifiers": ["Heroic", "Active", "Feedback", "Limited (Requires all components present)", "Limited (Components vanish)"],
+    "descriptor": "Summon",
+    "description": "You and other characters combine to summon a singular, powerful being. The components vanish while the combined form exists and share its damage."
+  },
+  {
+    "name": "Anatomic Split",
+    "base_effect": "Summon",
+    "cost_per_rank": 1,
+    "modifiers": ["Controlled", "Multiple Minions", "Mental Link", "Side-Effect (Lose use of separated part)"],
+    "descriptor": "Summon",
+    "description": "Split off parts of your body without harm, allowing them to act semi-independently to scout or manipulate objects."
+  },
+  {
+    "name": "Decoys / Shadow Clones",
+    "base_effect": "Illusion",
+    "cost_per_rank": 2,
+    "modifiers": ["Visual Illusion"],
+    "descriptor": "Summon",
+    "description": "Summon a mass of seemingly identical visual duplicates. They cannot physically interact but provide total concealment as you hide among them."
+  },
+  {
+    "name": "Marine Mastery",
+    "base_effect": "Summon",
+    "cost_per_rank": 1,
+    "modifiers": ["Variable General Type (Marine Life)", "Horde", "Multiple Minions", "Mental Link", "Limited to in/near water"],
+    "descriptor": "Summon",
+    "description": "Summon and command aquatic creatures, from schools of fish to sharks and whales."
+  },
+  {
+    "name": "Elemental Creatures",
+    "base_effect": "Summon",
+    "cost_per_rank": 8,
+    "modifiers": ["Broad Type (Elementals)", "Controlled"],
+    "descriptor": "Summon",
+    "description": "Summon or create semi-independent creatures formed out of raw elements (Earth, Water, Sound, etc.) that obey your commands."
+  },
+  {
+    "name": "Growth",
+    "base_effect": "Growth",
+    "cost_per_rank": 2,
+    "modifiers": [],
+    "descriptor": "Size",
+    "description": "Increase size. Each rank adds +1 Strength, +1 Stamina, +1 Mass. Every 2 ranks adds +1 Intimidation and subtracts 1 from Dodge/Parry. Every 4 ranks adds +1 Size and Reach."
+  },
+  {
+    "name": "Shrinking",
+    "base_effect": "Shrinking",
+    "cost_per_rank": 2,
+    "modifiers": ["Normal Strength (+1/rank) optional"],
+    "descriptor": "Size",
+    "description": "Decrease size. Each rank adds +1 Stealth and subtracts 1 Mass. Every 2 ranks adds +1 Dodge/Parry and subtracts 1 Intimidation. Every 4 ranks subtracts 1 Strength and Size."
+  },
+  {
+    "name": "Density Increase",
+    "base_effect": "Enhanced Trait",
+    "cost_per_rank": 2,
+    "modifiers": ["Growth (Does Not Change Size +0)"],
+    "descriptor": "Size",
+    "description": "Increase mass without changing size. Increases Strength and Stamina, but lowers Speed rank (–1 per 8 ranks). Does not alter active defenses or stealth."
+  },
+  {
+    "name": "Density Decrease",
+    "base_effect": "Insubstantial",
+    "cost_per_rank": 5,
+    "modifiers": ["Rank 4 (Incorporeal)"],
+    "descriptor": "Size",
+    "description": "Reduce your body's density to become ghost-like and unaffected by physical attacks."
+  },
+  {
+    "name": "Mass Compaction",
+    "base_effect": "Enhanced Trait",
+    "cost_per_rank": 2,
+    "modifiers": ["Strength and Toughness", "Limited to active Shrinking rank"],
+    "descriptor": "Size",
+    "description": "The smaller you become, the denser you get. Compacting your mass makes your smaller size effectively stronger and tougher."
+  },
+  {
+    "name": "Mass Dispersal",
+    "base_effect": "Insubstantial",
+    "cost_per_rank": 5,
+    "modifiers": ["Linked to Growth", "Limited to Increasing Size Only"],
+    "descriptor": "Size",
+    "description": "The larger you get, the less dense you become, spreading your body mass out until you become a giant, intangible cloud."
+  },
+  {
+    "name": "Microscopic Size",
+    "base_effect": "Shrinking",
+    "cost_per_rank": 2,
+    "modifiers": ["Atomic (+4 flat points)"],
+    "descriptor": "Size",
+    "description": "Shrink out of the ordinary world entirely. You have total concealment and are effectively Incorporeal to the macro-world."
+  },
+  {
+    "name": "Internal Attack",
+    "base_effect": "Affliction",
+    "cost_per_rank": 3,
+    "modifiers": ["Cumulative", "Affects Corporeal", "Resisted by Fortitude", "Quirk: Must use Atomic Shrinking"],
+    "descriptor": "Size",
+    "description": "Attack from within a target's body at microscopic size, disrupting their internal systems."
+  },
+  {
+    "name": "Phase Attack",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Affects Corporeal", "Alternate Resistance (Fortitude)"],
+    "descriptor": "Size",
+    "description": "Pass through the target in a zero-density state and partially solidify for an instant, causing painful disruption."
+  },
+  {
+    "name": "Massive Missile",
+    "base_effect": "Damage",
+    "cost_per_rank": 3,
+    "modifiers": ["Ranged", "Burst Area", "Quirk: Requires objects to throw"],
+    "descriptor": "Size",
+    "description": "Throw a small object and use your powers to cause it to grow rapidly in flight, landing as a massive area attack."
+  },
+  {
+    "name": "Shrink-Ray",
+    "base_effect": "Affliction",
+    "cost_per_rank": 3,
+    "modifiers": ["Ranged", "Progressive", "Resisted by Dodge", "Transformed (Tiny Size)"],
+    "descriptor": "Size",
+    "description": "Project a beam that causes the target to shrink to a tiny and helpless size."
+  },
+  {
+    "name": "Shrinking Dodge",
+    "base_effect": "Enhanced Trait",
+    "cost_per_rank": 1,
+    "modifiers": ["Dodge and Parry", "Reaction (When attacked)", "Linked to Shrinking"],
+    "descriptor": "Size",
+    "description": "Reflexively reduce your size when attacked to become a smaller, harder-to-hit target."
+  },
+  {
+    "name": "Microflight",
+    "base_effect": "Flight",
+    "cost_per_rank": 2,
+    "modifiers": ["Quirk: Must be using Shrinking"],
+    "descriptor": "Size",
+    "description": "At reduced size, ride air currents or channel kinetic energy to fly through the air."
+  },
+  {
+    "name": "Microport",
+    "base_effect": "Teleport",
+    "cost_per_rank": 3,
+    "modifiers": ["Accurate", "Extended", "Medium (Transmission Networks)"],
+    "descriptor": "Size",
+    "description": "Shrink to atomic size and 'ride' an electrical or radio carrier wave to emerge from another connected device."
+  },
+  {
+    "name": "Microverse Travel",
+    "base_effect": "Movement",
+    "cost_per_rank": 2,
+    "modifiers": ["Dimensional Travel 1 (Microverse)"],
+    "descriptor": "Size",
+    "description": "Shrink past the atomic level, shifting out of the physical universe and into a sub-atomic dimension."
+  },
+  {
+    "name": "Shrinking Storage",
+    "base_effect": "Feature",
+    "cost_per_rank": 1,
+    "modifiers": ["Reduce mass of carried items"],
+    "descriptor": "Size",
+    "description": "Shrink items to keep them easily on your person. Rank equals the mass rank of material you can carry with no effort."
+  },
+  {
+    "name": "Skin-Shifting",
+    "base_effect": "Morph",
+    "cost_per_rank": 5,
+    "modifiers": ["Rank 2 (Broad group)"],
+    "descriptor": "Morph",
+    "description": "Malleable skin and muscle allows you to reshape your appearance, limited only by your skeletal framework (cannot change size)."
+  },
+  {
+    "name": "Bouncing Ball",
+    "base_effect": "Leaping",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Morph",
+    "description": "Inflate your form into a rubbery ball or transform your legs into springs to bounce over considerable distances."
+  },
+  {
+    "name": "Living Glider",
+    "base_effect": "Flight",
+    "cost_per_rank": 1,
+    "modifiers": ["Gliding"],
+    "descriptor": "Morph",
+    "description": "Stretch and flatten out to become a living glider or parachute."
+  },
+  {
+    "name": "Living Trampoline",
+    "base_effect": "Movement",
+    "cost_per_rank": 2,
+    "modifiers": ["Safe Fall", "Affects Others"],
+    "descriptor": "Morph",
+    "description": "Stretch into a living trampoline to safely catch falling allies."
+  },
+  {
+    "name": "Stretching Stride",
+    "base_effect": "Speed",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Morph",
+    "description": "Elongate your legs like stilts to cover great distances with each stride."
+  },
+  {
+    "name": "Swinging Arms",
+    "base_effect": "Movement",
+    "cost_per_rank": 1,
+    "modifiers": ["Swinging"],
+    "descriptor": "Morph",
+    "description": "Elongate your arms to swing from them as if they were swing-lines."
+  },
+  {
+    "name": "Bio-Disruption",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Alternate Resistance (Fortitude)"],
+    "descriptor": "Biological",
+    "description": "With a touch, cause a painful disruption of the biological systems of a target's body."
+  },
+  {
+    "name": "Bio-Sculpting",
+    "base_effect": "Affliction",
+    "cost_per_rank": 2,
+    "modifiers": ["Cumulative", "Resisted by Fortitude", "Impaired, Disabled, Transformed"],
+    "descriptor": "Biological",
+    "description": "Reshape and mold a target's flesh, changing appearance or crippling physical abilities."
+  },
+  {
+    "name": "Pathogen",
+    "base_effect": "Affliction",
+    "cost_per_rank": 2,
+    "modifiers": ["Progressive", "Insidious", "Resisted by Fortitude"],
+    "descriptor": "Biological",
+    "description": "Inflict a disease organism on a target. The target may not become aware of the pathogen until it is too late."
+  },
+  {
+    "name": "Seizure",
+    "base_effect": "Affliction",
+    "cost_per_rank": 4,
+    "modifiers": ["Perception Ranged", "Cumulative", "Resisted by Fortitude", "Dazed, Stunned, Incapacitated"],
+    "descriptor": "Biological",
+    "description": "Trigger a neurological short-circuit, causing the target to suffer a stunning seizure."
+  },
+  {
+    "name": "Bio-Adaptation",
+    "base_effect": "Immunity",
+    "cost_per_rank": 1,
+    "modifiers": ["Fortitude Effects", "Limited (Only to effects previously experienced)"],
+    "descriptor": "Biological",
+    "description": "Hyper-mithridatism: Once you suffer a harmful biological effect (like a disease or poison), you instantly develop permanent immunity to it."
+  },
+  {
+    "name": "Enhanced Immune System",
+    "base_effect": "Immunity",
+    "cost_per_rank": 1,
+    "modifiers": ["Diseases and Poisons"],
+    "descriptor": "Biological",
+    "description": "Incredibly efficient immune system rendering you immune to ordinary pathogens and toxins."
+  },
+  {
+    "name": "Insensate",
+    "base_effect": "Immunity",
+    "cost_per_rank": 1,
+    "modifiers": ["Pain Effects"],
+    "descriptor": "Biological",
+    "description": "Voluntary control over your pain receptors, leaving you aware of damage but unaffected by pain."
+  },
+  {
+    "name": "Suspended Animation",
+    "base_effect": "Immunity",
+    "cost_per_rank": 1,
+    "modifiers": ["Aging, Starvation, Dehydration, Suffocation, Ongoing Biological Effects", "Limited (Subject is incapacitated)"],
+    "descriptor": "Biological",
+    "description": "Place yourself in a state where life functions are nearly suspended, halting the progression of disease or toxins while you wait for aid."
+  },
+  {
+    "name": "Dark Blast",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged", "Variable Descriptor (Cold, Force, or Life-drain)"],
+    "descriptor": "Shadow",
+    "description": "A blast or bolt of darkness strikes your target, manifesting as kinetic force, freezing cold, or necrotic drain."
+  },
+  {
+    "name": "Shadow Bind",
+    "base_effect": "Affliction",
+    "cost_per_rank": 3,
+    "modifiers": ["Ranged", "Resisted by Dodge", "Extra Condition", "Limited Degree", "Conditions: Hindered & Vulnerable, Defenseless & Immobilized"],
+    "descriptor": "Shadow",
+    "description": "Ribbons or chains of solid darkness bind and trap your target."
+  },
+  {
+    "name": "Shadow Shroud",
+    "base_effect": "Concealment",
+    "cost_per_rank": 4,
+    "modifiers": ["Burst Area", "Ranged", "Visual Senses", "Attack"],
+    "descriptor": "Shadow",
+    "description": "Create an inky cloud of darkness, blocking out all light and vision in the targeted area."
+  },
+  {
+    "name": "Swallowing Shadow",
+    "base_effect": "Movement",
+    "cost_per_rank": 4,
+    "modifiers": ["Dimensional Travel (Shadow World)", "Perception Ranged", "Attack", "Resisted by Will"],
+    "descriptor": "Shadow",
+    "description": "Engulf a target in darkness and banish them to a shadowy nether-world."
+  },
+  {
+    "name": "Dark Aura",
+    "base_effect": "Damage",
+    "cost_per_rank": 4,
+    "modifiers": ["Reaction (to being touched)"],
+    "descriptor": "Shadow",
+    "description": "A shadowy aura surrounds your body, damaging anyone who touches you."
+  },
+  {
+    "name": "Shadow Meld",
+    "base_effect": "Concealment",
+    "cost_per_rank": 2,
+    "modifiers": ["Visual", "Limited to areas of shadow or darkness"],
+    "descriptor": "Shadow",
+    "description": "Appear to 'melt' into the shadows, becoming virtually invisible while in any area with concealment provided by darkness."
+  },
+  {
+    "name": "Shadow Shaping",
+    "base_effect": "Create",
+    "cost_per_rank": 2,
+    "modifiers": [],
+    "descriptor": "Shadow",
+    "description": "Project and sculpt 'solid darkness' into different shapes, such as walls, barriers, or containment spheres."
+  },
+  {
+    "name": "Summon Shadows",
+    "base_effect": "Summon",
+    "cost_per_rank": 8,
+    "modifiers": ["Multiple Minions", "Horde"],
+    "descriptor": "Shadow",
+    "description": "Call shadow creatures from a nether dimension. They are insubstantial but can touch and manipulate physical objects."
+  },
+  {
+    "name": "Total Healing",
+    "base_effect": "Healing",
+    "cost_per_rank": 4,
+    "modifiers": ["Energizing", "Persistent", "Restorative", "Resurrection"],
+    "descriptor": "Life",
+    "description": "Considerable healing powers capable of treating any harm, restoring stamina, curing disease, and even restoring life to the dead."
+  },
+  {
+    "name": "Cure",
+    "base_effect": "Healing",
+    "cost_per_rank": 1,
+    "modifiers": ["Limited to Disease and Poison"],
+    "descriptor": "Life",
+    "description": "Treat conditions like disease and poisons, restoring the body to health without necessarily healing physical wounds."
+  },
+  {
+    "name": "Energize",
+    "base_effect": "Healing",
+    "cost_per_rank": 2,
+    "modifiers": ["Energizing", "Limited to Fatigue"],
+    "descriptor": "Life",
+    "description": "With a touch, banish fatigue and fill your subject with vital energy."
+  },
+  {
+    "name": "Lifeport",
+    "base_effect": "Teleport",
+    "cost_per_rank": 1,
+    "modifiers": ["Quirk: Cannot teleport into lifeless areas"],
+    "descriptor": "Life",
+    "description": "Move from place to place by traveling through the background field of 'life force' surrounding living beings."
+  },
+  {
+    "name": "Fast Action",
+    "base_effect": "Quickness",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Speed",
+    "description": "Perform routine tasks at superhuman speeds, such as rebuilding a house or disassembling a car in seconds."
+  },
+  {
+    "name": "Lightning Reflexes",
+    "base_effect": "Enhanced Trait",
+    "cost_per_rank": 1,
+    "modifiers": ["Improved Initiative"],
+    "descriptor": "Speed",
+    "description": "React quickly to danger, granting massive bonuses to your initiative modifier."
+  },
+  {
+    "name": "Vibrational Phasing",
+    "base_effect": "Insubstantial",
+    "cost_per_rank": 5,
+    "modifiers": ["Rank 4 (Incorporeal)"],
+    "descriptor": "Speed",
+    "description": "Vibrate your molecules to shift out of phase with ordinary matter, passing through it like a phantom."
+  },
+  {
+    "name": "Super-Sonic Punch",
+    "base_effect": "Damage",
+    "cost_per_rank": 1,
+    "modifiers": ["Strength-based Damage"],
+    "descriptor": "Speed",
+    "description": "Put tremendous momentum behind your punch, allowing you to hit an opponent like a freight train."
+  },
+  {
+    "name": "Power-Lifting",
+    "base_effect": "Enhanced Strength",
+    "cost_per_rank": 1,
+    "modifiers": ["Limited to Lifting"],
+    "descriptor": "Strength",
+    "description": "Possess sheer lifting ability completely out of proportion with your size and apparent strength."
+  },
+  {
+    "name": "Shockwave",
+    "base_effect": "Affliction",
+    "cost_per_rank": 1,
+    "modifiers": ["Burst Area", "Resisted by Dodge", "Dazed & Vulnerable, Stunned & Prone", "Extra Condition", "Limited Degree", "Limited to targets on the ground"],
+    "descriptor": "Strength",
+    "description": "Stomp or strike the ground to create powerful shock waves that knock everyone nearby off their feet."
+  },
+  {
+    "name": "Massive Knockback",
+    "base_effect": "Move Object",
+    "cost_per_rank": 1,
+    "modifiers": ["Close Range", "Limited to Flinging Targets Away", "Linked to Strength Damage"],
+    "descriptor": "Strength",
+    "description": "Deliver considerable momentum with your punches, sending targets flying away from you."
+  },
+  {
+    "name": "Crushing Gravity Field",
+    "base_effect": "Move Object",
+    "cost_per_rank": 3,
+    "modifiers": ["Burst Area", "Damaging", "Limited to Pulling Downwards"],
+    "descriptor": "Gravity",
+    "description": "Intensify gravity to pin targets to the ground, simultaneously crushing them beneath their own increased weight."
+  },
+  {
+    "name": "Null-G Field",
+    "base_effect": "Move Object",
+    "cost_per_rank": 2,
+    "modifiers": ["Burst Area", "Limited to Lifting Upwards"],
+    "descriptor": "Gravity",
+    "description": "Reverse gravity in an area, causing targets to float weightlessly, leaving them effectively immobilized."
+  },
+  {
+    "name": "Magnetic Blast",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged"],
+    "descriptor": "Magnetism",
+    "description": "A focused blast of magnetic force strikes your target."
+  },
+  {
+    "name": "Ferrokinesis",
+    "base_effect": "Move Object",
+    "cost_per_rank": 2,
+    "modifiers": ["Limited to Ferrous Metals"],
+    "descriptor": "Magnetism",
+    "description": "Lift and move metal objects at a distance using invisible magnetic fields."
+  },
+  {
+    "name": "Degauss",
+    "base_effect": "Nullify",
+    "cost_per_rank": 2,
+    "modifiers": ["Magnetism", "Simultaneous"],
+    "descriptor": "Magnetism",
+    "description": "Suspend or remove magnetism from a subject, wiping magnetic media or nullifying magnetic powers."
+  },
+  {
+    "name": "Tsunami",
+    "base_effect": "Damage",
+    "cost_per_rank": 4,
+    "modifiers": ["Line Area 8", "Limited to Along Shoreline", "Limited to Originating from Bodies of Water"],
+    "descriptor": "Water",
+    "description": "Command the unleashed fury of the sea in the form of a massive tidal wave."
+  },
+  {
+    "name": "Drown",
+    "base_effect": "Affliction",
+    "cost_per_rank": 4,
+    "modifiers": ["Ranged", "Cumulative", "Concentration", "Resisted by Fortitude", "Fatigued, Exhausted, Incapacitated"],
+    "descriptor": "Water",
+    "description": "Fill a target's lungs with water or envelop them in liquid, cutting off their air supply."
+  },
+  {
+    "name": "Water Form",
+    "base_effect": "Concealment",
+    "cost_per_rank": 6,
+    "modifiers": ["Visual (Limited to Underwater)", "Insubstantial 2", "Immunity 30 (Fortitude)"],
+    "descriptor": "Water",
+    "description": "Transform into an animate mass of water. Pass through watertight cracks and ignore physical harm."
+  },
+  {
+    "name": "Hydrokinesis",
+    "base_effect": "Move Object",
+    "cost_per_rank": 2,
+    "modifiers": ["Perception Range", "Limited to Water"],
+    "descriptor": "Water",
+    "description": "Water moves and shifts at your command, allowing you to manipulate bodies of water at a distance."
+  },
+  {
+    "name": "Fog",
+    "base_effect": "Environment",
+    "cost_per_rank": 1,
+    "modifiers": ["Visibility (-2 penalty)"],
+    "descriptor": "Weather",
+    "description": "Roll in a thick bank of fog, impairing visibility in the affected area."
+  },
+  {
+    "name": "Wind-Lifting",
+    "base_effect": "Move Object",
+    "cost_per_rank": 4,
+    "modifiers": ["Burst Area", "Selective"],
+    "descriptor": "Weather",
+    "description": "Focus powerful gusts of air to lift and move multiple objects around in an area."
+  },
+  {
+    "name": "Jinx",
+    "base_effect": "Affliction",
+    "cost_per_rank": 4,
+    "modifiers": ["Perception Ranged", "Resisted by Will", "Impaired & Vulnerable, Defenseless & Disabled", "Extra Condition", "Insidious", "Subtle 2"],
+    "descriptor": "Luck",
+    "description": "Curse a target with bad luck. The target is totally unaware of the jinx until things begin going awry."
+  },
+  {
+    "name": "Fortunate Failure",
+    "base_effect": "Nullify",
+    "cost_per_rank": 6,
+    "modifiers": ["Broad (Effects Countered by Coincidence)", "Reaction", "Effortless", "Simultaneous", "Close Range"],
+    "descriptor": "Luck",
+    "description": "Circumstances conspire to keep you safe: guns jam, attackers trip, or objects block incoming attacks."
+  },
+  {
+    "name": "Mystic Bolt",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged"],
+    "descriptor": "Magic",
+    "description": "A raw blast of arcane power, manifested as a glowing light striking with considerable force."
+  },
+  {
+    "name": "Mystic Shield",
+    "base_effect": "Protection",
+    "cost_per_rank": 1,
+    "modifiers": ["Sustained"],
+    "descriptor": "Magic",
+    "description": "Protects the caster with an aura or a flat geometric shield of glowing magical force."
+  },
+  {
+    "name": "Time Freeze",
+    "base_effect": "Affliction",
+    "cost_per_rank": 2,
+    "modifiers": ["Resisted by Will", "Hindered, Immobilized, Paralyzed"],
+    "descriptor": "Time",
+    "description": "Trap a target in a 'bubble' of stopped time, freezing them from the perspective of the outside world."
+  },
+  {
+    "name": "Blink Teleport",
+    "base_effect": "Teleport",
+    "cost_per_rank": 3,
+    "modifiers": ["Reaction (To imminent danger)"],
+    "descriptor": "Teleport",
+    "description": "Teleport reflexively in response to danger, allowing you to avoid any attack you can detect."
+  },
+  {
+    "name": "Portal Blast",
+    "base_effect": "Damage",
+    "cost_per_rank": 3,
+    "modifiers": ["Ranged", "Indirect", "Variable Descriptor (Environmental)"],
+    "descriptor": "Teleport",
+    "description": "Open a small portal to project a stream of matter or energy (fire, lightning, cold) from another location."
+  },
+  {
+    "name": "Blind Fighting",
+    "base_effect": "Senses",
+    "cost_per_rank": 1,
+    "modifiers": ["Accurate Hearing", "Counters Visual Concealment"],
+    "descriptor": "Biological",
+    "description": "Fight without the use of your eyes, relying entirely on hearing."
+  },
+  {
+    "name": "Chi Balance",
+    "base_effect": "Healing",
+    "cost_per_rank": 1,
+    "modifiers": ["Energizing", "Restorative", "Quirk: Requires 10 minutes"],
+    "descriptor": "Biological",
+    "description": "Manipulate trigger points and meridians to heal maladies and align energies."
+  },
+  {
+    "name": "Chi Focus",
+    "base_effect": "Enhanced Trait",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Biological",
+    "description": "Focus internal energy to temporarily enhance Strength, Stamina, Agility, or Defenses."
+  },
+  {
+    "name": "Chi Reading",
+    "base_effect": "Senses",
+    "cost_per_rank": 1,
+    "modifiers": ["Detect Health", "Detect Energy"],
+    "descriptor": "Biological",
+    "description": "Scan the internal energies of another creature to diagnose blockages or maladies."
+  },
+  {
+    "name": "Second Wind",
+    "base_effect": "Healing",
+    "cost_per_rank": 1,
+    "modifiers": ["Limited to Self", "Triggered (Once per conflict)"],
+    "descriptor": "Biological",
+    "description": "Shake off the effects of damage through sheer willpower and internal energy."
+  },
+  {
+    "name": "Extended Eyes/Ears",
+    "base_effect": "Morph",
+    "cost_per_rank": 1,
+    "modifiers": ["Elongation (Limited to Sense Organs)"],
+    "descriptor": "Morph",
+    "description": "Extend your eyes or ears to peer around corners or over obstacles."
+  },
+  {
+    "name": "Fingertip Lockpick",
+    "base_effect": "Morph",
+    "cost_per_rank": 1,
+    "modifiers": ["Feature (Lockpicking)"],
+    "descriptor": "Morph",
+    "description": "Extend a finger into a mechanical lock and morph it to match the interior mechanism."
+  },
+  {
+    "name": "Stretching",
+    "base_effect": "Elongation",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Morph",
+    "description": "Elongate your body and limbs to reach great distances or wrap up opponents."
+  },
+  {
+    "name": "Triple-Jointed",
+    "base_effect": "Shrinking",
+    "cost_per_rank": 3,
+    "modifiers": ["Shrinking 4", "Innate", "Acrobatics Check Required"],
+    "descriptor": "Morph",
+    "description": "Bend and contort to fit into surprisingly small spaces."
+  },
+  {
+    "name": "Master of Disguise",
+    "base_effect": "Morph",
+    "cost_per_rank": 5,
+    "modifiers": ["Continuous", "Deception Check Required"],
+    "descriptor": "Morph",
+    "description": "Quickly change your appearance to become virtually indistinguishable from a subject."
+  },
+  {
+    "name": "Master Escape Artist",
+    "base_effect": "Insubstantial",
+    "cost_per_rank": 4,
+    "modifiers": ["Limited to Escaping"],
+    "descriptor": "Morph",
+    "description": "Slip free of ropes, handcuffs, straitjackets, and bindings."
+  },
+  {
+    "name": "Master Linguist",
+    "base_effect": "Comprehend",
+    "cost_per_rank": 3,
+    "modifiers": ["Languages", "Quirk: Takes a scene to learn"],
+    "descriptor": "Biological",
+    "description": "Quickly figure out and speak a new language after brief exposure."
+  },
+  {
+    "name": "Number Cruncher",
+    "base_effect": "Quickness",
+    "cost_per_rank": 1,
+    "modifiers": ["Limited to Mathematical Calculations"],
+    "descriptor": "Biological",
+    "description": "Perform mathematical calculations rapidly in your head."
+  },
+  {
+    "name": "Speed Reader",
+    "base_effect": "Quickness",
+    "cost_per_rank": 1,
+    "modifiers": ["Limited to Reading"],
+    "descriptor": "Biological",
+    "description": "Read text and documents at superhuman speeds."
+  },
+  {
+    "name": "Situational Awareness",
+    "base_effect": "Senses",
+    "cost_per_rank": 1,
+    "modifiers": ["Danger Sense (Visual)"],
+    "descriptor": "Biological",
+    "description": "Hyper-aware of your surroundings, making you sensitive to potential ambushes."
+  },
+  {
+    "name": "Brilliant Deduction",
+    "base_effect": "Senses",
+    "cost_per_rank": 2,
+    "modifiers": ["Postcognition", "Investigation Check Required"],
+    "descriptor": "Biological",
+    "description": "Reconstruct past events with amazing accuracy by examining physical evidence."
+  },
+  {
+    "name": "Daredevil",
+    "base_effect": "Luck Control",
+    "cost_per_rank": 3,
+    "modifiers": [],
+    "descriptor": "Luck",
+    "description": "Fortune favors the bold; you frequently get lucky breaks when the chips are down."
+  },
+  {
+    "name": "Eagle-Eyed",
+    "base_effect": "Senses",
+    "cost_per_rank": 1,
+    "modifiers": ["Extended Vision"],
+    "descriptor": "Biological",
+    "description": "Sharp-eyed over much greater distances than most people."
+  },
+  {
+    "name": "Light Sleeper",
+    "base_effect": "Feature",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Biological",
+    "description": "Ignore the normal circumstance penalties to Perception checks while asleep."
+  },
+  {
+    "name": "Ambidextrous",
+    "base_effect": "Feature",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Biological",
+    "description": "Suffer no circumstance penalties for using your off-hand."
+  },
+  {
+    "name": "At a Glance",
+    "base_effect": "Senses",
+    "cost_per_rank": 1,
+    "modifiers": ["Rapid Vision"],
+    "descriptor": "Biological",
+    "description": "Instantly assess a scene with a single glance."
+  },
+  {
+    "name": "Assemble",
+    "base_effect": "Transform",
+    "cost_per_rank": 4,
+    "modifiers": ["Ranged", "Continuous", "Parts into finished machine"],
+    "descriptor": "Biological",
+    "description": "Assemble technology instantly out of disparate parts."
+  },
+  {
+    "name": "Computer Mind",
+    "base_effect": "Enhanced Trait",
+    "cost_per_rank": 1,
+    "modifiers": ["Eidetic Memory", "Quickness (Limited to Mental)"],
+    "descriptor": "Biological",
+    "description": "Perfect recall and the ability to think faster than an ordinary human."
+  },
+  {
+    "name": "Interface",
+    "base_effect": "Comprehend",
+    "cost_per_rank": 4,
+    "modifiers": ["Machines 2"],
+    "descriptor": "Biological",
+    "description": "Mentally interface with computers and networks, operating them directly."
+  },
+  {
+    "name": "Manipulate Technology",
+    "base_effect": "Move Object",
+    "cost_per_rank": 3,
+    "modifiers": ["Perception Ranged", "Precise", "Limited to Operating Machines"],
+    "descriptor": "Biological",
+    "description": "Operate device controls at a distance as if by an invisible hand."
+  },
+  {
+    "name": "Sensor Masking",
+    "base_effect": "Concealment",
+    "cost_per_rank": 10,
+    "modifiers": ["All Senses", "Limited to Technology"],
+    "descriptor": "Biological",
+    "description": "Blind electronic sensors, cameras, and computer devices to your presence."
+  },
+  {
+    "name": "Sensor Network",
+    "base_effect": "Remote Sensing",
+    "cost_per_rank": 2,
+    "modifiers": ["Visual", "Auditory", "Limited to Tech Sensors"],
+    "descriptor": "Biological",
+    "description": "Perceive through nearby closed-circuit cameras, microphones, and cell phones."
+  },
+  {
+    "name": "Tech Savant",
+    "base_effect": "Enhanced Skill",
+    "cost_per_rank": 1,
+    "modifiers": ["Technology"],
+    "descriptor": "Biological",
+    "description": "Intuitive ability to build, operate, and repair technology without formal training."
+  },
+  {
+    "name": "Aura Reading",
+    "base_effect": "Senses",
+    "cost_per_rank": 4,
+    "modifiers": ["Detect Emotional/Physical State", "Ranged"],
+    "descriptor": "Biological",
+    "description": "Perceive psychic auras to determine a subject's emotional state and health."
+  },
+  {
+    "name": "Clairsentience",
+    "base_effect": "Remote Sensing",
+    "cost_per_rank": 5,
+    "modifiers": ["All Senses"],
+    "descriptor": "Biological",
+    "description": "Shift your senses away from your body to perceive distant locations."
+  },
+  {
+    "name": "Empathy",
+    "base_effect": "Senses",
+    "cost_per_rank": 3,
+    "modifiers": ["Detect Emotion", "Acute", "Ranged"],
+    "descriptor": "Biological",
+    "description": "Sense the emotions of other minds."
+  },
+  {
+    "name": "Knowledge Transplant",
+    "base_effect": "Variable",
+    "cost_per_rank": 9,
+    "modifiers": ["Enhanced Skills/Languages", "Affects Others", "Perception Range"],
+    "descriptor": "Biological",
+    "description": "Borrow a skill or language from someone's mind and temporarily grant it to yourself or others."
+  },
+  {
+    "name": "Mental Detection",
+    "base_effect": "Senses",
+    "cost_per_rank": 5,
+    "modifiers": ["Detect Minds", "Ranged", "Acute", "Accurate"],
+    "descriptor": "Biological",
+    "description": "Detect, identify, and target the presence of other minds."
+  },
+  {
+    "name": "Sensory Link",
+    "base_effect": "Remote Sensing",
+    "cost_per_rank": 3,
+    "modifiers": ["All Senses", "Sense Dependent", "Limited to Mind Reading Subjects"],
+    "descriptor": "Biological",
+    "description": "Perceive whatever a subject you are in mental contact with perceives."
+  },
+  {
+    "name": "Telepathic Translation",
+    "base_effect": "Comprehend",
+    "cost_per_rank": 12,
+    "modifiers": ["Languages 3", "Affects Others", "Area (Hearing)"],
+    "descriptor": "Biological",
+    "description": "Create a telepathic field allowing everyone nearby to understand each other."
+  },
+  {
+    "name": "Chronal Memory",
+    "base_effect": "Feature",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Time",
+    "description": "Remember the original timeline if history is altered."
+  },
+  {
+    "name": "Chronal Bulwark",
+    "base_effect": "Feature",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Time",
+    "description": "Remain fixed in time; you do not physically change if history is altered."
+  },
+  {
+    "name": "Timeless",
+    "base_effect": "Immunity",
+    "cost_per_rank": 1,
+    "modifiers": ["Aging", "Time Effects"],
+    "descriptor": "Time",
+    "description": "Completely unaffected by the passage of time or temporal manipulation."
+  },
+  {
+    "name": "Replay",
+    "base_effect": "Senses",
+    "cost_per_rank": 5,
+    "modifiers": ["Precognition", "Feature (Retcon Events)"],
+    "descriptor": "Time",
+    "description": "Cause time to jump backwards slightly, allowing you to re-do recent events."
+  },
+  {
+    "name": "Dimensional Pocket",
+    "base_effect": "Feature",
+    "cost_per_rank": 1,
+    "modifiers": ["Extradimensional Storage"],
+    "descriptor": "Teleport",
+    "description": "Access a pocket dimension to store non-living items."
+  },
+  {
+    "name": "Dimensional Perspective",
+    "base_effect": "Senses",
+    "cost_per_rank": 4,
+    "modifiers": ["Vision Penetrates Concealment"],
+    "descriptor": "Teleport",
+    "description": "Perceive around 3D obstacles by shifting your perspective through higher dimensions."
+  },
+  {
+    "name": "Telekinesis",
+    "base_effect": "Move Object",
+    "cost_per_rank": 2,
+    "modifiers": ["Perception Ranged"],
+    "descriptor": "Biological",
+    "description": "Move objects at a distance without touching them."
+  },
+  {
+    "name": "Force Constructs",
+    "base_effect": "Create",
+    "cost_per_rank": 2,
+    "modifiers": [],
+    "descriptor": "Biological",
+    "description": "Project force fields to form solid objects."
+  },
+  {
+    "name": "Healing Light",
+    "base_effect": "Healing",
+    "cost_per_rank": 2,
+    "modifiers": ["Radiant"],
+    "descriptor": "Light",
+    "description": "Channel light energy that restores life-force."
+  },
+  {
+    "name": "Find Weakness",
+    "base_effect": "Enhanced Extra",
+    "cost_per_rank": 1,
+    "modifiers": ["Penetrating"],
+    "descriptor": "Biological",
+    "description": "Overcome impervious defenses by finding weak spots."
+  },
+  {
+    "name": "Mind Control",
+    "base_effect": "Affliction",
+    "cost_per_rank": 4,
+    "modifiers": ["Perception Ranged", "Cumulative", "Resisted by Will"],
+    "descriptor": "Biological",
+    "description": "Impose your will on other minds."
+  },
+  {
+    "name": "Mind Reading",
+    "base_effect": "Mind Reading",
+    "cost_per_rank": 2,
+    "modifiers": [],
+    "descriptor": "Biological",
+    "description": "Read a target's thoughts and probe memories."
+  },
+  {
+    "name": "Power Nullification",
+    "base_effect": "Nullify",
+    "cost_per_rank": 1,
+    "modifiers": ["Broad", "Simultaneous"],
+    "descriptor": "Biological",
+    "description": "Shut down a target's powers."
+  },
+  {
+    "name": "Power Mimicry",
+    "base_effect": "Variable",
+    "cost_per_rank": 6,
+    "modifiers": ["Limited to Catalysts"],
+    "descriptor": "Biological",
+    "description": "Duplicate the powers of those nearby."
+  },
+  {
+    "name": "Shapeshift",
+    "base_effect": "Variable",
+    "cost_per_rank": 8,
+    "modifiers": ["Action"],
+    "descriptor": "Morph",
+    "description": "Transform your physical body in a wide variety of ways."
+  },
+  {
+    "name": "Plant Growth",
+    "base_effect": "Create",
+    "cost_per_rank": 2,
+    "modifiers": ["Permanent"],
+    "descriptor": "Earth",
+    "description": "Grow plants instantly to form barricades or bridges."
+  },
+  {
+    "name": "Running Speed",
+    "base_effect": "Speed",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Speed",
+    "description": "Move at incredible ground speeds."
+  },
+  {
+    "name": "Super-Strength",
+    "base_effect": "Enhanced Strength",
+    "cost_per_rank": 2,
+    "modifiers": [],
+    "descriptor": "Strength",
+    "description": "Sheer physical power beyond human limits."
+  },
+  {
+    "name": "Control Technology",
+    "base_effect": "Affliction",
+    "cost_per_rank": 1,
+    "modifiers": ["Affects Objects Only", "Perception Ranged"],
+    "descriptor": "Biological",
+    "description": "Exert control over technological devices."
+  },
+  {
+    "name": "Teleport",
+    "base_effect": "Teleport",
+    "cost_per_rank": 2,
+    "modifiers": [],
+    "descriptor": "Teleport",
+    "description": "Move instantly from one place to another."
+  },
+  {
+    "name": "Time Stop",
+    "base_effect": "Quickness",
+    "cost_per_rank": 2,
+    "modifiers": ["Linked to Speed"],
+    "descriptor": "Time",
+    "description": "Put time on 'pause', freezing the world while you move."
+  },
+  {
+    "name": "Water Blast",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged"],
+    "descriptor": "Water",
+    "description": "Strike with a high-pressure blast of water."
+  },
+  {
+    "name": "Weather Control",
+    "base_effect": "Environment",
+    "cost_per_rank": 4,
+    "modifiers": ["Selective"],
+    "descriptor": "Weather",
+    "description": "Control the weather in a massive radius around you."
+  },
+  {
+    "name": "Transmutation",
+    "base_effect": "Transform",
+    "cost_per_rank": 5,
+    "modifiers": ["Broad to Broad"],
+    "descriptor": "Magic",
+    "description": "Transform inanimate matter into virtually anything."
+  },
+  {
+    "name": "Singularity",
+    "base_effect": "Damage",
+    "cost_per_rank": 4,
+    "modifiers": ["Burst Area", "Linked to Move Object"],
+    "descriptor": "Gravity",
+    "description": "Create a micro black hole that crushes matter."
+  },
+  {
+    "name": "Gravity Field",
+    "base_effect": "Move Object",
+    "cost_per_rank": 2,
+    "modifiers": ["Burst Area", "Limited to Pulling Downwards"],
+    "descriptor": "Gravity",
+    "description": "Intensify gravity to pin targets to the ground."
+  },
+  {
+    "name": "Sonic Scream",
+    "base_effect": "Damage",
+    "cost_per_rank": 2,
+    "modifiers": ["Ranged", "Sonic"],
+    "descriptor": "Sonic",
+    "description": "A focused blast of sound that smashes objects."
+  },
+	{
+    "name": "Blind Fighting",
+    "base_effect": "Senses",
+    "cost_per_rank": 1,
+    "modifiers": ["Accurate Hearing", "Counters Visual Concealment"],
+    "descriptor": "Martial Arts, Sensory",
+    "description": "You have trained to move and fight without the use of your eyes, allowing you to more easily deal with darkness, blindness, and concealed foes."
+  },
+  {
+    "name": "Chi Balance",
+    "base_effect": "Healing",
+    "cost_per_rank": 1,
+    "modifiers": ["Energizing", "Restorative", "Quirk: Requires at least 10 minutes (-2)"],
+    "descriptor": "Martial Arts, Life",
+    "description": "Manipulating trigger points and meridians allows you to balance and align a patient’s energies to treat and cure various maladies."
+  },
+  {
+    "name": "Chi Focus",
+    "base_effect": "Enhanced Trait",
+    "cost_per_rank": 1,
+    "modifiers": ["Affects Strength, Stamina, Agility, or Awareness"],
+    "descriptor": "Martial Arts, Enhancement",
+    "description": "By focusing your internal energy through meditation techniques, you can enhance your abilities temporarily."
+  },
+  {
+    "name": "Chi Reading",
+    "base_effect": "Senses",
+    "cost_per_rank": 1,
+    "modifiers": ["Detect Health", "Detect Energy"],
+    "descriptor": "Martial Arts, Sensory",
+    "description": "You can 'read' or scan the internal energies of another creature, feeling their degree of health and identifying blockages."
+  },
+  {
+    "name": "Second Wind",
+    "base_effect": "Healing",
+    "cost_per_rank": 1,
+    "modifiers": ["Limited to Self", "Triggered (Once per conflict)"],
+    "descriptor": "Martial Arts, Healing",
+    "description": "Your determination, willpower, and internal energy allow you to shake off the effects of damage and keep fighting."
+  },
+  {
+    "name": "Extended Eyes/Ears",
+    "base_effect": "Morph",
+    "cost_per_rank": 1,
+    "modifiers": ["Elongation (Limited to Sense Organs)"],
+    "descriptor": "Morph, Sensory",
+    "description": "You extend your eyes out to peer around corners or over obstacles while the rest of you remains hidden."
+  },
+  {
+    "name": "Fingertip Lockpick",
+    "base_effect": "Morph",
+    "cost_per_rank": 1,
+    "modifiers": ["Feature (Lockpicking)"],
+    "descriptor": "Morph, Utility",
+    "description": "You extend a finger into a mechanical lock and morph it to match the interior of the mechanism, forming a key to open it."
+  },
+  {
+    "name": "Stretching",
+    "base_effect": "Elongation",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Morph, Physical",
+    "description": "You can elongate your body and limbs, stretching them out to greater length, gaining a bonus to grab checks."
+  },
+  {
+    "name": "Triple-Jointed",
+    "base_effect": "Shrinking",
+    "cost_per_rank": 3,
+    "modifiers": ["Shrinking 4", "Innate", "Concentration", "Acrobatics Check Required"],
+    "descriptor": "Physical, Utility",
+    "description": "You can bend and contort to fit into surprisingly small spaces and areas."
+  },
+  {
+    "name": "Master of Disguise",
+    "base_effect": "Morph",
+    "cost_per_rank": 5,
+    "modifiers": ["Continuous", "Deception Check Required", "Removable", "Standard Action"],
+    "descriptor": "Utility, Disguise",
+    "description": "You can quickly change your appearance in startling ways, becoming virtually indistinguishable from your subject."
+  },
+  {
+    "name": "Master Escape Artist",
+    "base_effect": "Insubstantial",
+    "cost_per_rank": 4,
+    "modifiers": ["Limited to Escaping"],
+    "descriptor": "Utility, Skill",
+    "description": "You can easily slip free of ropes, handcuffs, straitjackets, bindings, and cages."
+  },
+  {
+    "name": "Master Linguist",
+    "base_effect": "Comprehend",
+    "cost_per_rank": 3,
+    "modifiers": ["Languages", "Quirk: Takes a scene to learn"],
+    "descriptor": "Utility, Skill",
+    "description": "You have such a talent for languages that you can quickly figure out a new language if exposed to it for a short time."
+  },
+  {
+    "name": "Number Cruncher",
+    "base_effect": "Quickness",
+    "cost_per_rank": 1,
+    "modifiers": ["Limited to Mathematical Calculations"],
+    "descriptor": "Mental, Speed",
+    "description": "You can perform complex mathematical calculations rapidly in your head."
+  },
+  {
+    "name": "Speed Reader",
+    "base_effect": "Quickness",
+    "cost_per_rank": 1,
+    "modifiers": ["Limited to Reading"],
+    "descriptor": "Mental, Speed",
+    "description": "You can process and read large blocks of text at superhuman speeds."
+  },
+  {
+    "name": "Situational Awareness",
+    "base_effect": "Senses",
+    "cost_per_rank": 1,
+    "modifiers": ["Danger Sense (Visual)"],
+    "descriptor": "Mental, Sensory",
+    "description": "You are hyper-aware of your surroundings, making you particularly sensitive to potential threats and ambushes."
+  },
+  {
+    "name": "Brilliant Deduction",
+    "base_effect": "Senses",
+    "cost_per_rank": 2,
+    "modifiers": ["Postcognition", "Investigation Check Required"],
+    "descriptor": "Mental, Sensory",
+    "description": "Reconstruct entire past events with amazing accuracy just by examining the available evidence."
+  },
+  {
+    "name": "Daredevil",
+    "base_effect": "Luck Control",
+    "cost_per_rank": 3,
+    "modifiers": [],
+    "descriptor": "Luck",
+    "description": "Fortune favors the bold. You frequently get lucky breaks when the chips are down."
+  },
+  {
+    "name": "Eagle-Eyed",
+    "base_effect": "Senses",
+    "cost_per_rank": 1,
+    "modifiers": ["Extended Vision"],
+    "descriptor": "Physical, Sensory",
+    "description": "You are sharp-eyed over much greater distances than most people."
+  },
+  {
+    "name": "Light Sleeper",
+    "base_effect": "Feature",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Biological",
+    "description": "You are unaffected by circumstance penalties to Perception checks while asleep, making you more likely to hear danger."
+  },
+  {
+    "name": "Ambidextrous",
+    "base_effect": "Feature",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Physical",
+    "description": "You suffer no circumstance penalties due to which hand you use to perform a task."
+  },
+  {
+    "name": "At a Glance",
+    "base_effect": "Senses",
+    "cost_per_rank": 1,
+    "modifiers": ["Rapid Vision"],
+    "descriptor": "Mental, Sensory",
+    "description": "You take things in quickly, instantly assessing a scene with a single glance."
+  },
+  {
+    "name": "Assemble",
+    "base_effect": "Transform",
+    "cost_per_rank": 4,
+    "modifiers": ["Ranged", "Continuous"],
+    "descriptor": "Technology, Creation",
+    "description": "Assemble technology instantly out of collections of parts, causing them to fly together of their own accord."
+  },
+  {
+    "name": "Computer Mind",
+    "base_effect": "Enhanced Trait",
+    "cost_per_rank": 1,
+    "modifiers": ["Eidetic Memory", "Quickness (Limited to Mental)"],
+    "descriptor": "Technology, Mental",
+    "description": "Your mind functions like a computer, with perfect recall and the ability to process thoughts faster than a human."
+  },
+  {
+    "name": "Interface",
+    "base_effect": "Comprehend",
+    "cost_per_rank": 4,
+    "modifiers": ["Machines 2"],
+    "descriptor": "Technology, Mental",
+    "description": "Mentally interface with computers and networks, operating them as if you were a connected computer yourself."
+  },
+  {
+    "name": "Manipulate Technology",
+    "base_effect": "Move Object",
+    "cost_per_rank": 3,
+    "modifiers": ["Perception Ranged", "Precise", "Limited to Operating Machines"],
+    "descriptor": "Technology, Telekinesis",
+    "description": "Operate technology at a distance without directly touching it, as if its controls were moved by an invisible person."
+  },
+  {
+    "name": "Sensor Masking",
+    "base_effect": "Concealment",
+    "cost_per_rank": 10,
+    "modifiers": ["All Senses", "Limited to Technology"],
+    "descriptor": "Technology, Stealth",
+    "description": "Blind electronic sensors and computer-connected devices to your presence."
+  },
+  {
+    "name": "Sensor Network",
+    "base_effect": "Remote Sensing",
+    "cost_per_rank": 2,
+    "modifiers": ["Visual and Auditory", "Limited to Technological Sensors"],
+    "descriptor": "Technology, Sensory",
+    "description": "Perceive through nearby closed-circuit cameras, security monitors, microphones, and cell phones."
+  },
+  {
+    "name": "Tech Savant",
+    "base_effect": "Enhanced Skill",
+    "cost_per_rank": 1,
+    "modifiers": ["Technology"],
+    "descriptor": "Technology, Mental",
+    "description": "Considerable intuitive ability to build, operate, and repair technology without formal training."
+  },
+  {
+    "name": "Aura Reading",
+    "base_effect": "Senses",
+    "cost_per_rank": 4,
+    "modifiers": ["Detect Emotional and Physical State", "Ranged"],
+    "descriptor": "Mental, Sensory",
+    "description": "Perceive the psychic auras of other minds, determining their emotional state and physical health."
+  },
+  {
+    "name": "Clairsentience",
+    "base_effect": "Remote Sensing",
+    "cost_per_rank": 5,
+    "modifiers": ["All Senses"],
+    "descriptor": "Mental, Sensory",
+    "description": "Shift your senses away from your physical body, perceiving distant locations as if you were there."
+  },
+  {
+    "name": "Empathy",
+    "base_effect": "Senses",
+    "cost_per_rank": 3,
+    "modifiers": ["Detect Emotion", "Acute", "Ranged"],
+    "descriptor": "Mental, Sensory",
+    "description": "Sense the emotions of other minds, allowing for insight into their true feelings."
+  },
+  {
+    "name": "Knowledge Transplant",
+    "base_effect": "Variable",
+    "cost_per_rank": 9,
+    "modifiers": ["Affects Others", "Limited to Intellect Skills", "Perception Range", "Sense-Dependent (Mental Contact)"],
+    "descriptor": "Mental, Telepathy",
+    "description": "Borrow a skill from someone else's mind and temporarily grant it to yourself or an ally."
+  },
+  {
+    "name": "Mental Detection",
+    "base_effect": "Senses",
+    "cost_per_rank": 5,
+    "modifiers": ["Detect Minds", "Ranged", "Acute", "Accurate"],
+    "descriptor": "Mental, Sensory",
+    "description": "Detect the presence of other minds, allowing you to distinguish individuals and target them with mental powers."
+  },
+  {
+    "name": "Sensory Link",
+    "base_effect": "Remote Sensing",
+    "cost_per_rank": 3,
+    "modifiers": ["All Senses", "Sense Dependent", "Limited to Subjects of Mental Contact"],
+    "descriptor": "Mental, Telepathy",
+    "description": "Perceive whatever a subject you are in mental contact with perceives, at the same time they do."
+  },
+  {
+    "name": "Telepathic Translation",
+    "base_effect": "Comprehend",
+    "cost_per_rank": 12,
+    "modifiers": ["Languages 3", "Affects Others", "Perception Area (Hearing)"],
+    "descriptor": "Mental, Telepathy",
+    "description": "Create a telepathic field around you, allowing everyone in the area to understand each other's languages."
+  },
+  {
+    "name": "Chronal Memory",
+    "base_effect": "Feature",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Time, Mental",
+    "description": "If history is changed, your memory contains two versions of events: the current timeline and the original one."
+  },
+  {
+    "name": "Chronal Bulwark",
+    "base_effect": "Feature",
+    "cost_per_rank": 1,
+    "modifiers": [],
+    "descriptor": "Time, Physical",
+    "description": "You are 'fixed' in time such that when history is changed, your traits do not change with it."
+  },
+  {
+    "name": "Timeless",
+    "base_effect": "Immunity",
+    "cost_per_rank": 1,
+    "modifiers": ["Aging", "Time Effects"],
+    "descriptor": "Time, Biological",
+    "description": "You are a fixed point in time, immune to aging from the normal passage of time."
+  },
+  {
+    "name": "Replay",
+    "base_effect": "Senses",
+    "cost_per_rank": 5,
+    "modifiers": ["Precognition 4", "Feature 1 (Retcon Events)"],
+    "descriptor": "Time, Manipulation",
+    "description": "Cause time to 'jump' backwards slightly, allowing you to re-do recent events for a different outcome."
+  },
+  {
+    "name": "Speed Dodge",
+    "base_effect": "Enhanced Trait",
+    "cost_per_rank": 1,
+    "modifiers": ["Dodge and Parry"],
+    "descriptor": "Speed, Defense",
+    "description": "Your power enhances your reaction time, allowing you to more easily dodge and evade attacks at super-speed."
+  },
+  {
+    "name": "Summon Shadows",
+    "base_effect": "Summon",
+    "cost_per_rank": 8,
+    "modifiers": ["Multiple Minions", "Horde"],
+    "descriptor": "Shadow, Minions",
+    "description": "Summon shadow creatures from a nether dimension to do your bidding."
+  }
+
+]

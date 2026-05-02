@@ -1,0 +1,186 @@
+{
+  "ranks": [
+    {
+      "rank": -5,
+      "mass": "1/4 lb.",
+      "time": "6 seconds",
+      "distance": "3 feet",
+      "volume": "1/2 cubic foot"
+    },
+    {
+      "rank": -4,
+      "mass": "1/2 lb.",
+      "time": "12 seconds",
+      "distance": "6 feet",
+      "volume": "1 cubic foot"
+    },
+    {
+      "rank": -3,
+      "mass": "1 lb.",
+      "time": "30 seconds",
+      "distance": "15 feet",
+      "volume": "2 cubic feet"
+    },
+    {
+      "rank": -2,
+      "mass": "3 lbs.",
+      "time": "1 minute",
+      "distance": "30 feet",
+      "volume": "8 cubic feet"
+    },
+    {
+      "rank": -1,
+      "mass": "6 lbs.",
+      "time": "2 minutes",
+      "distance": "60 feet",
+      "volume": "15 cubic feet"
+    },
+    {
+      "rank": 0,
+      "mass": "12 lbs.",
+      "time": "6 minutes",
+      "distance": "120 feet",
+      "volume": "30 cubic feet"
+    },
+    {
+      "rank": 1,
+      "mass": "25 lbs.",
+      "time": "12 minutes",
+      "distance": "250 feet",
+      "volume": "60 cubic feet"
+    },
+    {
+      "rank": 2,
+      "mass": "50 lbs.",
+      "time": "30 minutes",
+      "distance": "500 feet",
+      "volume": "125 cubic feet"
+    },
+    {
+      "rank": 3,
+      "mass": "100 lbs.",
+      "time": "1 hour",
+      "distance": "1000 feet / 1/5 mile",
+      "volume": "250 cubic feet"
+    },
+    {
+      "rank": 4,
+      "mass": "200 lbs.",
+      "time": "2 hours",
+      "distance": "1/3 mile",
+      "volume": "500 cubic feet"
+    },
+    {
+      "rank": 5,
+      "mass": "400 lbs.",
+      "time": "4 hours",
+      "distance": "1/2 mile",
+      "volume": "1000 cubic feet"
+    },
+    {
+      "rank": 6,
+      "mass": "800 lbs.",
+      "time": "8 hours",
+      "distance": "1 mile",
+      "volume": "2000 cubic feet"
+    },
+    {
+      "rank": 7,
+      "mass": "1600 lbs. / 3/4 ton",
+      "time": "16 hours",
+      "distance": "2 miles",
+      "volume": "4000 cubic feet"
+    },
+    {
+      "rank": 8,
+      "mass": "1.5 tons",
+      "time": "1 day",
+      "distance": "4 miles",
+      "volume": "8000 cubic feet"
+    },
+    {
+      "rank": 9,
+      "mass": "3 tons",
+      "time": "2 days",
+      "distance": "8 miles",
+      "volume": "15,000 cubic feet"
+    },
+    {
+      "rank": 10,
+      "mass": "6 tons",
+      "time": "4 days",
+      "distance": "16 miles",
+      "volume": "30,000 cubic feet"
+    },
+    {
+      "rank": 11,
+      "mass": "12 tons",
+      "time": "1 week",
+      "distance": "32 miles",
+      "volume": "60,000 cubic feet"
+    },
+    {
+      "rank": 12,
+      "mass": "25 tons",
+      "time": "2 weeks",
+      "distance": "60 miles",
+      "volume": "125,000 cubic feet"
+    },
+    {
+      "rank": 13,
+      "mass": "50 tons",
+      "time": "1 month",
+      "distance": "120 miles",
+      "volume": "250,000 cubic feet"
+    },
+    {
+      "rank": 14,
+      "mass": "100 tons",
+      "time": "2 months",
+      "distance": "250 miles",
+      "volume": "500,000 cubic feet"
+    },
+    {
+      "rank": 15,
+      "mass": "200 tons",
+      "time": "4 months",
+      "distance": "500 miles",
+      "volume": "1 million cubic feet"
+    },
+    {
+      "rank": 16,
+      "mass": "400 tons",
+      "time": "8 months",
+      "distance": "1000 miles",
+      "volume": "2 million cubic feet"
+    },
+    {
+      "rank": 17,
+      "mass": "800 tons",
+      "time": "1.5 years",
+      "distance": "2000 miles",
+      "volume": "4 million cubic feet"
+    },
+    {
+      "rank": 18,
+      "mass": "1600 tons",
+      "time": "3 years",
+      "distance": "4000 miles",
+      "volume": "8 million cubic feet"
+    },
+    {
+      "rank": 19,
+      "mass": "3200 tons",
+      "time": "6 years",
+      "distance": "8000 miles",
+      "volume": "15 million cubic feet"
+    },
+    {
+      "rank": 20,
+      "mass": "6400 tons",
+      "time": "12 years",
+      "distance": "16,000 miles",
+      "volume": "30 million cubic feet"
+    }
+  ]
+}
